@@ -149,14 +149,3 @@ python src/analyze_failures.py
 - **Submission Summaries**: [`reports/submission_summary.pdf`](reports/submission_summary.pdf), [`reports/submission_summary.md`](reports/submission_summary.md)
 
 ---
-
-## 10. AI-Tool Usage Disclosure
-
-AI-assisted tools were used during the development of this project:
-
-- **Tools Used**: **Antigravity IDE** and **ChatGPT**.
-- **AI-Assisted Tasks**:
-  - **Code Scaffolding & Automation**: Assisting with generating and refactoring the Python/Pandas scripts (`src/data_inspection.py`, `src/create_annotation_template.py`, `src/annotation/annotate_batch_01.py`–`05.py`, `src/evaluate_annotations.py`, `src/analyze_failures.py`) and automated CSV/set-consistency validation checks.
-  - **Methodology & Documentation Drafting**: Structuring [`reports/evaluation_methodology.md`](reports/evaluation_methodology.md), drafting sections of [`reports/failure_analysis.md`](reports/failure_analysis.md) and [`reports/submission_summary.md`](reports/submission_summary.md), and formatting project documentation.
-  - **Annotation Assistance & Result Interpretation**: Generating initial annotation drafts across the five 10-row batches and assisting with interpretation of micro/macro metrics and failure patterns.
-- **Review & Verification**: Deterministic Python validation scripts verified row counts (`50`), taxonomy compliance (`54` skills), verbatim preservation of source descriptions and `original_model_tags`, exact set-consistency identities, and metric recomputation against the supplied dataset. Because batch annotations were prepared with AI assistance across the five batches, exact per-row human review effort cannot be separated independently from the recorded batch scripts; all outputs are grounded in and checked against the supplied job description texts.
