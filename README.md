@@ -149,3 +149,7 @@ python src/analyze_failures.py
 - **Submission Summaries**: [`reports/submission_summary.pdf`](reports/submission_summary.pdf), [`reports/submission_summary.md`](reports/submission_summary.md)
 
 ---
+
+## 10. Development Tools & Verification
+
+Development tools, including Antigravity IDE and ChatGPT, assisted with initial code scaffolding, documentation and annotation drafts. The resulting implementation and annotations were checked using Python validation scripts to verify dataset integrity, taxonomy compliance, annotation consistency and evaluation metrics.
