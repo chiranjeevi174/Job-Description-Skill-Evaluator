@@ -1,0 +1,7 @@
+evaluation_mode,averaging,total_tp,total_fp,total_fn,precision,recall,f1_score,numerator,denominator,notes
+Strict (Exact Match),Micro,154,46,73,0.77,0.678414,0.721311,154,227,Pooled counts across all 50 JDs using original_model_tags.
+Strict (Exact Match),Macro,154,46,73,0.783143,0.672333,0.708183,50,50,Arithmetic mean across 50 JDs (zero_division=0).
+Normalized (Synonym-Aware),Micro,172,28,55,0.86,0.757709,0.805621,172,227,Pooled counts across all 50 JDs using normalized_model_tags.
+Normalized (Synonym-Aware),Macro,172,28,55,0.876476,0.749333,0.7907,50,50,Arithmetic mean across 50 JDs (zero_division=0).
+Category Recall (Normalized),Required Skills,152,,25,,0.858757,,152,177,Correctly predicted required skills / Total required skills (152/177).
+Category Recall (Normalized),Optional Skills,20,,30,,0.4,,20,50,Correctly predicted optional skills / Total optional skills (20/50).
